@@ -26,6 +26,7 @@ export const honors=[
  ["Scholar of the Year","NUESA & AESA, Faculty of Engineering"],
  ["OPay Scholarship","Top 20 in LASU, only engineering student"],
  ["FlexiSAF Internship Program (FIP)","Completed · Generative AI & Data Science Pathway · Sep–Dec 2026"],
+ ["Univast Satellite Engineering Scholarship","75% partial merit scholarship · Learn How to Build a Satellite from Scratch · Dec 2026"],
  ["AltSchool Africa Data Science Scholar","Professional diploma cohort"],
  ["Graduate Member, GMNSE","Nigerian Society of Engineers"],
  ["P-COREN","Council for the Regulation of Engineering in Nigeria"],
@@ -57,6 +58,7 @@ export const projects=[
 ];
 
 export const experience=[
+ {r:"Satellite Engineering Trainee · Learn How to Build a Satellite from Scratch",o:"Univast",p:"Dec 2026 - Present",l:"Remote",a:["Awarded a 75% partial merit scholarship among the top applicants from 100+ candidates.","Training in end-to-end satellite design, subsystem architecture, and spacecraft engineering fundamentals."]},
  {r:"Data Science & Generative AI Intern",o:"FlexiSAF Edusoft",p:"Sep 2026 - Dec 2026 · Completed",l:"Remote",a:["Completed the FlexiSAF Internship Program (FIP), September–December 2026 cohort, in the Generative AI & Data Science pathway.","Built data-science workflows and generative-AI integrations; cleared first-month milestones with distinction."]},
  {r:"Undergraduate Researcher & Team Lead - SkyClerk",o:"Lagos State University",p:"Oct 2025 - Sep 2026",l:"Lagos",a:["Designed the full autonomous mission architecture for a secure-delivery UAV.","Integrated telemetry, perception sensors and a web mission dashboard.","Engineered a 3D-printed modular cargo bay with servo release."]},
  {r:"Field Engineering & Technical Mentorship",o:"GMNSE · P-COREN",p:"2024 - Present",l:"Lagos",a:["NSE Certificate of Excellence as Overall Best Engineering Student.","Hands-on laboratory operations and technical evaluations under full safety compliance."]},
