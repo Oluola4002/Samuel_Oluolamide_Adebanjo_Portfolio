@@ -18,7 +18,7 @@ export const stats=[
 ];
 
 export const honors=[
- ["Overall Best Graduating Student","LASU Class of 2026 · 4.97/5.00"],
+ ["Overall Best Graduating Student","Sunbeth Excellence Partnership Program (SEPP) award · LASU Class of 2026 · 4.97/5.00"],
  ["Top 100 African Future Leaders","Class of 2026 cohort"],
  ["ASME Christopher L. Hoffmann Memorial Scholarship","$2,500 international merit award"],
  ["Nexus 2.0 Hackathon: Second Runner-Up","Team Greengineers, 2025"],
@@ -79,6 +79,8 @@ export const skills:Record<string,string[]>={
 };
 
 export const recognitions=[
+ {t:"Sunbeth Excellence Partnership Program",d:"₦10,000,000 award to the Overall Best Graduating Student, Lagos State University · 2025/2026.",img:"/images/sunbeth-sepp-award-presentation.jpg",fit:"contain"},
+ {t:"SEPP award presentation",d:"Celebrating the LASU Overall Best Graduating Student award with university leadership.",img:"/images/sunbeth-sepp-best-graduate.jpg",fit:"contain"},
  {t:"Award collection",d:"LASU Best Graduating Student, NSE Certificate of Excellence, SEPP, NUESA Scholar of the Year.",img:"/images/awards-trophies.jpg",fit:"cover"},
  {t:"Convocation, LASU",d:"Celebrated by university leadership.",img:"/images/convocation-dignitaries.jpg",fit:"cover"},
  {t:"Africa Future Leaders 2026",d:"Top 100 selection.",img:"/images/africa-future-leaders-2026.jpg",fit:"cover"},
