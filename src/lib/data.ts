@@ -25,6 +25,7 @@ export const honors=[
  ["AESA Article Writing Competition","Third place, 2025"],
  ["Scholar of the Year","NUESA & AESA, Faculty of Engineering"],
  ["OPay Scholarship","Top 20 in LASU, only engineering student"],
+ ["FlexiSAF Internship Program (FIP)","Completed · Generative AI & Data Science Pathway · Sep–Dec 2026"],
  ["AltSchool Africa Data Science Scholar","Professional diploma cohort"],
  ["Graduate Member, GMNSE","Nigerian Society of Engineers"],
  ["P-COREN","Council for the Regulation of Engineering in Nigeria"],
@@ -56,7 +57,7 @@ export const projects=[
 ];
 
 export const experience=[
- {r:"Data Science & Generative AI Intern",o:"FlexiSAF Edusoft",p:"Sep 2026 - Dec 2026",l:"Remote",a:["Built data-science workflows and generative-AI integrations in the FlexiSAF Internship Program.","Cleared first-month milestones with distinction."]},
+ {r:"Data Science & Generative AI Intern",o:"FlexiSAF Edusoft",p:"Sep 2026 - Dec 2026 · Completed",l:"Remote",a:["Completed the FlexiSAF Internship Program (FIP), September–December 2026 cohort, in the Generative AI & Data Science pathway.","Built data-science workflows and generative-AI integrations; cleared first-month milestones with distinction."]},
  {r:"Undergraduate Researcher & Team Lead - SkyClerk",o:"Lagos State University",p:"Oct 2025 - Sep 2026",l:"Lagos",a:["Designed the full autonomous mission architecture for a secure-delivery UAV.","Integrated telemetry, perception sensors and a web mission dashboard.","Engineered a 3D-printed modular cargo bay with servo release."]},
  {r:"Field Engineering & Technical Mentorship",o:"GMNSE · P-COREN",p:"2024 - Present",l:"Lagos",a:["NSE Certificate of Excellence as Overall Best Engineering Student.","Hands-on laboratory operations and technical evaluations under full safety compliance."]},
  {r:"Deep-Tech R&D Intern - UAVs & Robotics",o:"Innovia Labs",p:"Apr 2025 - Sep 2025",l:"Nigeria",a:["CAD in Onshape, CAM on CNC and BambuLab 3D printers.","IoT integrations with Wazilab hardware for drone telemetry."]},
@@ -79,6 +80,7 @@ export const skills:Record<string,string[]>={
 };
 
 export const recognitions=[
+ {t:"FlexiSAF Internship Program · Certificate of Completion",d:"Generative AI & Data Science Pathway · September–December 2026 cohort.",img:"/images/flexisaf-internship-completion.png",fit:"contain"},
  {t:"Sunbeth Excellence Partnership Program",d:"₦10,000,000 Sunbeth Excellence Partnership Program award plus a Governor's ₦20,000,000 cash prize for the Overall Best Graduating Student, Lagos State University · 2025/2026.",img:"/images/sunbeth-sepp-award-presentation.jpg",fit:"contain"},
  {t:"SEPP award presentation",d:"Celebrating the LASU Overall Best Graduating Student award with university leadership.",img:"/images/sunbeth-sepp-best-graduate.jpg",fit:"contain"},
  {t:"Award collection",d:"LASU Best Graduating Student, NSE Certificate of Excellence, SEPP, NUESA Scholar of the Year.",img:"/images/awards-trophies.jpg",fit:"cover"},
