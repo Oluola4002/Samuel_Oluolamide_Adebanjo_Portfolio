@@ -99,6 +99,8 @@ export const recognitions=[
 ];
 
 export const moments=[
+ {t:"SPE NAICE 2026 · Conference",d:"At the Society of Petroleum Engineers Nigerian Annual International Conference and Exhibition.",img:"/images/spe-naice-2026-conference.jpg"},
+ {t:"SPE NAICE 2026 · Attendee portrait",d:"Conference day at NAICE 2026.",img:"/images/spe-naice-2026-attendee.jpg"},
  {t:"Beyond The Niche",d:"Keynote on resilient aerospace careers, Oct 2026.",img:"/images/speaking-beyond-the-niche.jpg"},
  {t:"Space Clubs Week",d:"School outreach with Space Club LASU.",img:"/images/space-clubs-week-outreach-01.jpg"},
  {t:"Aircraft model prototyping",d:"3D-printed model in the engineering lab.",img:"/images/aircraft-model-prototyping.jpg"},
