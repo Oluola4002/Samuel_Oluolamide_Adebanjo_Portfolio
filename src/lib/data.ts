@@ -50,6 +50,7 @@ export const papers=[
 ];
 
 export const projects=[
+ {t:"Aeroprognostix",k:"Aerospace AI · Predictive maintenance",img:"/images/aeroastro-intelligence.png",fit:"contain",d:"Multimodal AI/ML and computer vision framework for aerospace predictive maintenance, structural defect inspection, and remaining useful life estimation across propulsion, airframe, and spacecraft systems. The active computer-vision module uses YOLO and PyTorch for structural defect inspection, with setup and dataset auditing underway.",tags:["Computer Vision","YOLO · PyTorch","Aerospace Prognostics"],href:"https://github.com/Oluola4002/Aeroprognostix"},
  {t:"SkyClerk",k:"Autonomous delivery UAV",img:"/images/skyclerk-logo.jpg",fit:"cover",d:"Team lead. Designed the full autonomous flight flow, from loading and takeoff through waypoint navigation, landing, offloading and return-to-base, with a telemetry dashboard and 3D-printed cargo bay.",tags:["ROS2","ESP32","Onshape","Telemetry"]},
  {t:"AeroAgroPay",k:"OPay NICA 2026 · Drone agritech",img:"/images/aeroagropay-ui.png",fit:"cover",d:"Pay-as-you-go precision spraying drone with Gemini-powered NDVI crop scanning that builds alternative credit scores for unbanked smallholder farmers.",tags:["Gemini AI","Computer vision","ESP32"]},
  {t:"EcoGreenCred",k:"Nexus 2.0 · Second Runner-Up",img:"/images/spe-lasu-project-event.png",fit:"contain",d:"Campus sustainability rewards platform paired with a weight-measuring smart bin. Team Greengineers, ₦100,000 prize.",tags:["Smart bin","Rewards","IoT"]},

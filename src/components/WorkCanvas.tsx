@@ -31,7 +31,7 @@ export default function WorkCanvas(){
      <Image src={x.img} alt={x.t} fill quality={95} sizes="(max-width:1024px) 100vw, 640px" loading="lazy" className="object-contain p-4"/>
     </div>)}
     <div className="glass absolute inset-x-4 bottom-4 flex items-center justify-between gap-4 rounded-2xl px-5 py-4 sm:inset-x-auto sm:left-6 sm:min-w-[300px]">
-     <div><p className="font-mono text-[10px] uppercase tracking-[.16em] text-ink-400">{p.k}</p><p className="mt-1 font-serif text-2xl leading-none">{p.t}</p></div>
+     <div><p className="font-mono text-[10px] uppercase tracking-[.16em] text-ink-400">{p.k}</p><p className="mt-1 font-serif text-2xl leading-none">{p.t}</p>{p.href&&<a href={p.href} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-xs text-ink-600 underline decoration-ink-300 underline-offset-4 hover:text-ink">View on GitHub ↗</a>}</div>
      <span className="font-mono text-xs text-ink-400">{a+1}/{projects.length}</span>
     </div>
    </div>

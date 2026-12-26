@@ -102,7 +102,7 @@ export default function Home(){
   {/* WORK */}
   <section id="work" className="cv py-16 md:py-24">
    <div className="wrap">
-    <Head n="03" e="Selected work" t={<>Robotics, CAD &amp; <em>autonomous systems</em> built for the real world.</>} s="Five projects, from a delivery drone to a 360 m² aircraft hangar."/>
+    <Head n="03" e="Selected work" t={<>Robotics, CAD &amp; <em>autonomous systems</em> built for the real world.</>} s="Six projects, from aerospace AI and a delivery drone to a 360 m² aircraft hangar."/>
     <div data-r><WorkCanvas/></div>
    </div>
   </section>
